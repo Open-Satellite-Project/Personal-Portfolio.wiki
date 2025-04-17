@@ -1,8 +1,3 @@
-사이트
-![image](https://github.com/user-attachments/assets/0a9686d2-877e-4d68-8121-da00a7909350)
-
-App
-![image](https://github.com/user-attachments/assets/7a72ae13-0320-4a2a-8611-7feed42871cb)
 
 계획 UseCase
 ![image](https://github.com/user-attachments/assets/347e0537-788f-4df8-8b25-ced9bd39d5a1)
