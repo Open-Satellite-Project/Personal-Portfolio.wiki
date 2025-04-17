@@ -8,7 +8,7 @@
 계획 화면 설계
 ---
 Web
-![image](https://github.com/user-attachments/assets/aafa6c38-f9ac-41d3-92b3-e502986a07ce)
+![image](https://github.com/user-attachments/assets/917e6b3e-af04-4c0b-a58e-dab5fd7e8d8b)
 
 App
 ![image](https://github.com/user-attachments/assets/112dd4e6-05f4-4fdf-87f4-3f650b92543d)
